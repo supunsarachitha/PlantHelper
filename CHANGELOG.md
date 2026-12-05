@@ -2,6 +2,11 @@
 
 All notable changes to PlantHelper are recorded here. Versions follow `ApplicationDisplayVersion` in `src/PlantHelper/PlantHelper.csproj`.
 
+## 1.0.2
+
+### Maintenance
+- Updated Microsoft.Maui.Controls to 10.0.130 and Microsoft.Extensions.Logging.Debug to 10.0.15.
+
 ## 1.0.1
 
 ### Maintenance
